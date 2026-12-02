@@ -4,6 +4,6 @@ Installable Android builds (APK) of Aaron Ersando's mobile projects. Source code
 
 | App | Stack | Download | Source |
 | --- | --- | --- | --- |
-| ZMEN (demo build) | Flutter, Firebase, FastAPI | [ZMEN-demo.apk](https://github.com/silv-grid/app-downloads/releases/download/zmen-v1/ZMEN-demo.apk) | [zmen](https://github.com/silv-grid/zmen) |
+| ZMEN (demo build, latest) | Flutter, Firebase, FastAPI | [ZMEN-v2-demo.apk](https://github.com/silv-grid/app-downloads/releases/download/zmen-v2/ZMEN-v2-demo.apk) | [zmen](https://github.com/silv-grid/zmen) |
 
 More apps are added as releases here. Each release says what the build does and does not include.
